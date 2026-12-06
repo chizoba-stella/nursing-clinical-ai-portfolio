@@ -81,7 +81,25 @@ I am interested in opportunities involving:
 - Clinical reasoning assessment
 - Nursing education and healthcare research
 
-I am particularly interested in contributing my nursing expertise to healthcare AI development and evaluation initiatives, including opportunities within Mercor's nursing talent network.
+## Advanced Clinical AI Evaluation and Nursing Safety Assessment
+
+A collection of simulated clinical scenarios demonstrating advanced nursing judgement and the ability to evaluate AI-generated healthcare responses.
+
+**Areas covered:**
+- Sepsis recognition and escalation
+- Anticoagulant medication safety
+- Obstetric emergencies and pre-eclampsia
+- Paediatric fever assessment
+- Suspected stroke recognition and prioritisation
+
+**Skills demonstrated:**
+- Clinical accuracy assessment
+- Patient safety evaluation
+- Nursing prioritisation
+- Identification of unsafe AI recommendations
+- Evidence-based clinical reasoning
+
+[View Project 2](07-Advanced-Clinical-AI-Evaluation/README.md)
 
 ## Important Portfolio Note
 
