@@ -99,7 +99,7 @@ A collection of simulated clinical scenarios demonstrating advanced nursing judg
 - Identification of unsafe AI recommendations
 - Evidence-based clinical reasoning
 
-[View Project 2](Advanced-Clinical-AI-Evaluation/README.md)
+[View Project 2](Advanced-Clinical-AI-Evaluation)
 
 ## Important Portfolio Note
 
